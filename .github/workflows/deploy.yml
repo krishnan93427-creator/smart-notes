@@ -28,7 +28,7 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p dist
-          cp index.html dist/index.html
+          cp index.html manifest.webmanifest sw.js smart-notes.svg smart-notes-192.png smart-notes-512.png dist/
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
