@@ -1,5 +1,5 @@
-const CACHE_NAME = 'smart-notes-shell-v1';
-const APP_FILES = ['./', './index.html', './manifest.webmanifest', './smart-notes-192.png', './smart-notes-512.png'];
+const CACHE_NAME = 'smart-notes-shell-v2';
+const APP_FILES = ['./', './index.html', './manifest.webmanifest', './smart-notes.svg', './smart-notes-192.png', './smart-notes-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
 });
