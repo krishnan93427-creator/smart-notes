@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Smart Notes",
+  "short_name": "Smart Notes",
+  "description": "A focused space for your notes, ideas, and plans.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fa",
+  "theme_color": "#202d3a",
+  "icons": [
+    { "src": "./smart-notes-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./smart-notes-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
